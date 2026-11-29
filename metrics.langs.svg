@@ -1,11 +1,11 @@
 <svg width="900" height="488" viewBox="0 0 900 488" xmlns="http://www.w3.org/2000/svg">
 <style>text{font-family:ui-monospace,"SFMono-Regular",monospace}</style>
 <rect width="900" height="488" rx="8" fill="#0d1117"/>
-<text x="16" y="18" font-size="11" fill="#8b949e">Most used languages code volume</text><path d="M130.00 38.00 A82 82 0 1 1 86.42 189.46 L101.30 165.74 A54 54 0 1 0 130.00 66.00Z" fill="#6E4C13"/>
-<path d="M84.62 188.30 A82 82 0 0 1 57.59 81.53 L82.31 94.66 A54 54 0 0 0 100.12 164.98Z" fill="#3572A5"/>
-<path d="M58.62 79.64 A82 82 0 0 1 97.13 44.87 L108.36 70.53 A54 54 0 0 0 82.99 93.42Z" fill="#dea584"/>
+<text x="16" y="18" font-size="11" fill="#8b949e">Most used languages code volume</text><path d="M130.00 38.00 A82 82 0 1 1 86.45 189.48 L101.32 165.75 A54 54 0 1 0 130.00 66.00Z" fill="#6E4C13"/>
+<path d="M84.64 188.31 A82 82 0 0 1 57.59 81.52 L82.32 94.66 A54 54 0 0 0 100.13 164.99Z" fill="#3572A5"/>
+<path d="M58.62 79.64 A82 82 0 0 1 97.14 44.87 L108.36 70.53 A54 54 0 0 0 83.00 93.42Z" fill="#dea584"/>
 <path d="M99.11 44.04 A82 82 0 0 1 108.73 40.81 L115.99 67.85 A54 54 0 0 0 109.66 69.98Z" fill="#6e4a7e"/>
-<path d="M110.81 40.28 A82 82 0 0 1 116.46 39.13 L121.08 66.74 A54 54 0 0 0 117.36 67.50Z" fill="#3A4E3A"/>
+<path d="M110.81 40.28 A82 82 0 0 1 116.46 39.13 L121.09 66.74 A54 54 0 0 0 117.36 67.50Z" fill="#3A4E3A"/>
 <path d="M118.58 38.80 A82 82 0 0 1 119.77 38.64 L123.26 66.42 A54 54 0 0 0 122.48 66.53Z" fill="#f1e05a"/>
 <path d="M121.90 38.40 A82 82 0 0 1 121.91 38.40 L124.67 66.26 A54 54 0 0 0 124.67 66.26Z" fill="#701516"/><text x="130" y="126" font-size="20" font-weight="bold" fill="#c9d1d9" text-anchor="middle">16</text><text x="130" y="140" font-size="9" fill="#8b949e" text-anchor="middle">languages</text><circle cx="220" cy="27" r="4" fill="#6E4C13"/><text x="230" y="31" font-size="11" fill="#c9d1d9">Assembly</text><text x="493" y="31" font-size="11" fill="#8b949e" text-anchor="end">59.3%</text><rect x="325" y="35" width="160.0" height="4" rx="2" fill="#21262d"/><rect x="325" y="35" width="94.9" height="4" rx="2" fill="#6E4C13"/>
 <circle cx="220" cy="53" r="4" fill="#3572A5"/><text x="230" y="57" font-size="11" fill="#c9d1d9">Python</text><text x="493" y="57" font-size="11" fill="#8b949e" text-anchor="end">23.9%</text><rect x="325" y="61" width="160.0" height="4" rx="2" fill="#21262d"/><rect x="325" y="61" width="38.2" height="4" rx="2" fill="#3572A5"/>
