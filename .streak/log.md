@@ -13,3 +13,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 10 (2026-12-01 13:38)**: All of the clocks in the movie "Pulp Fiction" are stuck on 4:20.  | "Only those who will risk going too far can possibly find out how far one can go."
 - **Day 11 (2026-12-01 13:38)**: Yo-yos were used as weapons by warriors in the Philippines in the 16th century. | "He who possesses most must be most afraid of loss."
 - **Day 12 (2026-12-01 13:38)**: A “jiffy” is the scientific name for 1/100th of a second. | "The greatest step towards a life of simplicity is to learn to let go."
+- **Day 13 (2026-12-01 13:38)**: A B-25 bomber crashed into the 79th floor of the Empire State Building on July 28, 1945. | "To do great work one must be very idle as well as very industrious."
