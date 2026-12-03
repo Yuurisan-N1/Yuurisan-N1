@@ -16,3 +16,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 13 (2026-12-01 13:38)**: A B-25 bomber crashed into the 79th floor of the Empire State Building on July 28, 1945. | "To do great work one must be very idle as well as very industrious."
 - **Day 14 (2026-12-02 19:39)**: Jim Morrison, of the 60's rock group The Doors, was the first rock star to be arrested on stage.
 - **Day 15 (2026-12-02 19:39)**: The pancreas produces Insulin.
+- **Day 16 (2026-12-03 23:14)**: Mosquito repellents don`t repel. They hide you. The spray blocks the mosquito`s sensors so they don`t know you`re there. | "Be the reason someone smiles. Be the reason someone feels loved and believes in the goodness in people."
