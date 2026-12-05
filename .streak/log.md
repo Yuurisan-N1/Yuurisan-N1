@@ -29,3 +29,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 26 (2026-12-05 05:37)**: Worcestershire sauce in essentially an Anchovy Ketchup. | "To be persuasive we must be believable; to be believable we must be credible; to be credible we must be truthful."
 - **Day 27 (2026-12-05 05:37)**: One in ten people live on an island. | "Great deeds are usually wrought at great risks."
 - **Day 28 (2026-12-05 05:37)**: Chocolate can kill dogs; it directly affects their heart and nervous system. | "I was wise enough to never grow up while fooling most people into believing I had."
+- **Day 29 (2026-12-05 05:37)**: Proportional to their size, cats have the largest eyes of all mammals. | "The best way out is always through."
