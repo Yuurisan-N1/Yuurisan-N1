@@ -26,3 +26,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 23 (2026-12-04 12:27)**: Winston Churchill was born in a ladies room during a dance. | "Human behavior flows from three main sources: desire, emotion, and knowledge."
 - **Day 24 (2026-12-04 12:27)**: 1,800 cigarettes are smoked per person each year in China. | "Our greatest fears lie in anticipation."
 - **Day 25 (2026-12-04 12:27)**: The six official languages of the U.N. are: English, French, Arabic, Chinese, Russian and Spanish. | "Who wishes to fight must first count the cost."
+- **Day 26 (2026-12-05 05:37)**: Worcestershire sauce in essentially an Anchovy Ketchup. | "To be persuasive we must be believable; to be believable we must be credible; to be credible we must be truthful."
