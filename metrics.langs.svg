@@ -1,12 +1,12 @@
 <svg width="900" height="488" viewBox="0 0 900 488" xmlns="http://www.w3.org/2000/svg">
 <style>text{font-family:ui-monospace,"SFMono-Regular",monospace}</style>
 <rect width="900" height="488" rx="8" fill="#0d1117"/>
-<text x="16" y="18" font-size="11" fill="#8b949e">Most used languages code volume</text><path d="M130.00 38.00 A82 82 0 1 1 93.47 193.42 L105.95 168.35 A54 54 0 1 0 130.00 66.00Z" fill="#6E4C13"/>
-<path d="M91.56 192.43 A82 82 0 0 1 53.10 91.54 L79.36 101.26 A54 54 0 0 0 104.69 167.70Z" fill="#3572A5"/>
-<path d="M53.87 89.54 A82 82 0 0 1 94.70 45.99 L106.76 71.26 A54 54 0 0 0 79.86 99.94Z" fill="#dea584"/>
-<path d="M96.65 45.09 A82 82 0 0 1 105.85 41.64 L114.09 68.40 A54 54 0 0 0 108.04 70.67Z" fill="#6e4a7e"/>
-<path d="M107.91 41.03 A82 82 0 0 1 113.31 39.72 L119.01 67.13 A54 54 0 0 0 115.45 68.00Z" fill="#3A4E3A"/>
-<path d="M115.42 39.31 A82 82 0 0 1 119.72 38.65 L123.23 66.43 A54 54 0 0 0 120.40 66.86Z" fill="#f1e05a"/>
+<text x="16" y="18" font-size="11" fill="#8b949e">Most used languages code volume</text><path d="M130.00 38.00 A82 82 0 1 1 93.43 193.39 L105.92 168.33 A54 54 0 1 0 130.00 66.00Z" fill="#6E4C13"/>
+<path d="M91.52 192.41 A82 82 0 0 1 53.12 91.48 L79.37 101.22 A54 54 0 0 0 104.66 167.69Z" fill="#3572A5"/>
+<path d="M53.89 89.47 A82 82 0 0 1 94.70 45.99 L106.75 71.26 A54 54 0 0 0 79.88 99.90Z" fill="#dea584"/>
+<path d="M96.65 45.09 A82 82 0 0 1 105.84 41.64 L114.09 68.40 A54 54 0 0 0 108.04 70.67Z" fill="#6e4a7e"/>
+<path d="M107.90 41.03 A82 82 0 0 1 113.31 39.72 L119.01 67.13 A54 54 0 0 0 115.45 68.00Z" fill="#3A4E3A"/>
+<path d="M115.41 39.31 A82 82 0 0 1 119.71 38.65 L123.23 66.43 A54 54 0 0 0 120.39 66.86Z" fill="#f1e05a"/>
 <path d="M121.85 38.41 A82 82 0 0 1 121.86 38.40 L124.64 66.27 A54 54 0 0 0 124.63 66.27Z" fill="#701516"/><text x="130" y="126" font-size="20" font-weight="bold" fill="#c9d1d9" text-anchor="middle">16</text><text x="130" y="140" font-size="9" fill="#8b949e" text-anchor="middle">languages</text><circle cx="220" cy="27" r="4" fill="#6E4C13"/><text x="230" y="31" font-size="11" fill="#c9d1d9">Assembly</text><text x="493" y="31" font-size="11" fill="#8b949e" text-anchor="end">57.8%</text><rect x="325" y="35" width="160.0" height="4" rx="2" fill="#21262d"/><rect x="325" y="35" width="92.4" height="4" rx="2" fill="#6E4C13"/>
 <circle cx="220" cy="53" r="4" fill="#3572A5"/><text x="230" y="57" font-size="11" fill="#c9d1d9">Python</text><text x="493" y="57" font-size="11" fill="#8b949e" text-anchor="end">23.3%</text><rect x="325" y="61" width="160.0" height="4" rx="2" fill="#21262d"/><rect x="325" y="61" width="37.3" height="4" rx="2" fill="#3572A5"/>
 <circle cx="220" cy="79" r="4" fill="#dea584"/><text x="230" y="83" font-size="11" fill="#c9d1d9">Rust</text><text x="493" y="83" font-size="11" fill="#8b949e" text-anchor="end">12.3%</text><rect x="325" y="87" width="160.0" height="4" rx="2" fill="#21262d"/><rect x="325" y="87" width="19.6" height="4" rx="2" fill="#dea584"/>
