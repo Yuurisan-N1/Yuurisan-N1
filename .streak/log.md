@@ -75,3 +75,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 72 (2026-12-18 03:35)**: 40% of all people who come to a party in your home snoop in your medicine cabinet | "There are more quarrels smothered by just shutting your mouth, and holding it shut, than by all the wisdom in the world."
 - **Day 73 (2026-12-18 03:35)**: Lorne Greene had one of his nipples bitten off by an alligator while he was host of "Lorne Greene`s Wild Kingdom." | "To bear trials with a calm mind robs misfortune of its strength and burden."
 - **Day 74 (2026-12-18 03:35)**: In England, the Speaker of the House is not allowed to speak.  | "A person is only by the thoughts that he chooses."
+- **Day 75 (2026-12-18 03:35)**: The human heart creates enough pressure when it pumps out to the body to squirt blood 30 feet. | "The best leaders are constantly learning, curious about where they made mistakes and actively looking for areas where they might have it wrong."
