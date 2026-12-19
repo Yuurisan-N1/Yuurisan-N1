@@ -77,3 +77,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 74 (2026-12-18 03:35)**: In England, the Speaker of the House is not allowed to speak.  | "A person is only by the thoughts that he chooses."
 - **Day 75 (2026-12-18 03:35)**: The human heart creates enough pressure when it pumps out to the body to squirt blood 30 feet. | "The best leaders are constantly learning, curious about where they made mistakes and actively looking for areas where they might have it wrong."
 - **Day 76 (2026-12-19 03:29)**: The people of Israel consume more turkeys per capita than any other country. | "The only thing new in the world is the history you do not know."
+- **Day 77 (2026-12-19 03:29)**: Steely Dan got their name from a sexual device depicted in the book `The Naked Lunch`.   | "The only thing new in the world is the history you do not know."
