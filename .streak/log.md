@@ -99,3 +99,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 96 (2026-12-23 04:24)**: Owls are the only birds that can see the color blue. | "A man has to learn that he cannot command things but that he can command himself; that he cannot coerce the wills of others but that he can mold and master his own will."
 - **Day 97 (2026-12-24 04:31)**: Some individuals express concern sharing their soap, rightly so, considering 75% of all people wash from top to bottom. | "There is peace even in the storm."
 - **Day 98 (2026-12-24 04:31)**: It takes about 142.18 licks to reach the center of a Tootsie pop. | "Better to live until you die."
+- **Day 99 (2026-12-24 04:31)**: Over 1000 birds a year die from smashing into windows! | "Success is going from failure to failure without losing your enthusiasm"
