@@ -101,3 +101,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 98 (2026-12-24 04:31)**: It takes about 142.18 licks to reach the center of a Tootsie pop. | "Better to live until you die."
 - **Day 99 (2026-12-24 04:31)**: Over 1000 birds a year die from smashing into windows! | "Success is going from failure to failure without losing your enthusiasm"
 - **Day 100 (2026-12-25 04:10)**: Frank Lloyd Wright's son invented Lincoln Logs. | "Happiness is when what you think, what you say, and what you do are in harmony."
+- **Day 101 (2026-12-25 04:10)**: Steely Dan got their name from a sexual device depicted in the book `The Naked Lunch`.   | "You don't need a weatherman to know which way the wind blows."
