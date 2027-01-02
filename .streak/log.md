@@ -133,3 +133,4 @@ Hidden file, only here to keep the contribution streak alive.
 - **Day 130 (2027-01-02 04:28)**: Abraham Lincoln’s ghost is said to haunt the White House. | "Good, better, best. Never let it rest. 'Til your good is better and your better is best."
 - **Day 131 (2027-01-02 04:28)**: All US Presidents have worn glasses; some just didn`t like being seen wearing them in public. | "Live and act within the limit of your knowledge and keep expanding it to the limit of your life."
 - **Day 132 (2027-01-02 04:28)**: Montpelier, Vermont is the only state capital without a McDonalds. | "Be fascinated instead of frustrated."
+- **Day 133 (2027-01-02 04:28)**: An ostrich`s eye is bigger than its brain.   | "Nothing external to you has any power over you."
